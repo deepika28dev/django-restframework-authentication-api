@@ -1,0 +1,26 @@
+
+# =========================
+# Virtual Environment
+# =========================
+env/
+venv/
+myenv/
+.venv/
+
+
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+*.env
+
+# =========================
+# Django Migrations
+# (Optional: comment if you want to track them)
+# =========================
+migrations/
+!migrations/__init__.py
+
+
