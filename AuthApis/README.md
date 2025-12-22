@@ -18,7 +18,7 @@ A robust Authentication System built with Django and Django REST Framework (DRF)
 -   **Django**: High-level Python web framework.
 -   **Django REST Framework**: Toolkit for building Web APIs.
 -   **SimpleJWT**: JSON Web Token authentication for DRF.
--   **SQLite**: Default database (configurable to PostgreSQL/MySQL via `.env`).
+-   **MySQL**: Database (configurable to MySQL via `.env`).
 -   **Python-Dotenv**: Management of environment variables.
 
 ## 📋 API Endpoints
@@ -69,9 +69,12 @@ Create a `.env` file in the project root directory (next to `manage.py`) and add
 SECRET_KEY=your_secret_key_here
 DEBUG=True
 ALLOWED_HOSTS=localhost,127.0.0.1
-DB_ENGINE=django.db.backends.sqlite3
-DB_NAME=db.sqlite3
-EMAIL_USER=your_email@gmail.com
+DB_ENGINE=django.db.backends.mysql
+DB_NAME=your_localhost_db
+DB_USER=localhost_user
+DB_PASSWORD=Local_password
+DB_HOST=localhost
+DB_PORT=3306EMAIL_USER=your_email@gmail.com
 EMAIL_PASS=your_email_app_password
 ```
 
